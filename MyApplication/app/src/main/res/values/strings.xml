@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+        <!-- 🌟 Nom de l'application -->
+        <string name="app_name">My Application</string>
+
+        <!-- Ajouter d’autres strings ici si besoin -->
+        <string name="login">Connexion</string>
+        <string name="register">Inscription</string>
+        <string name="logout">Déconnexion</string>
+</resources>
